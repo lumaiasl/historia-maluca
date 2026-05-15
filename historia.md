@@ -1,1 +1,3 @@
 Era uma vez uma canguru chamada Sally...
+
+Desde que se tornou mascote da Lady Byron, Sally sente falta de casa e apesar de gostar muito da vida que tem ao lado de sua dona, Sally gostaria de revisitar seu antigo lar e poder contar suas histórias para seus pais. Então Sally parte para uma aventura de volta para sua casa onde foi criada.
